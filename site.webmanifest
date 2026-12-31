@@ -1,0 +1,15 @@
+{
+  "name": "رسالة حب",
+  "short_name": "رسالة حب",
+  "lang": "ar",
+  "dir": "rtl",
+  "display": "standalone",
+  "start_url": "./index.html",
+  "scope": "./",
+  "theme_color": "#0b1434",
+  "background_color": "#0b1434",
+  "icons": [
+    {"src":"heart-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"heart-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
